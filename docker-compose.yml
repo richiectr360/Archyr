@@ -1,0 +1,9 @@
+# Local / demo: API + built SPA on one port (FastAPI mounts web/dist when present).
+services:
+  archyr:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # CI-friendly stub graph in containers without LLM keys (override for real runs):
+      ARCHYR_STUB_GRAPH: "${ARCHYR_STUB_GRAPH:-true}"

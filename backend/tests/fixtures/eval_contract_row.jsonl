@@ -1,0 +1,1 @@
+{"case_id": "fixture-1", "query": "test", "expected_answer": "gold", "generated_answer": "out", "retrieved_doc_ids": ["c1"], "gold_relevant_doc_ids": ["c1"], "tool_trace": [{"tool_name": "t", "success": true, "latency_ms": 1.0}]}

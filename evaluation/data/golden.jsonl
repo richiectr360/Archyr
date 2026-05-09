@@ -1,0 +1,1 @@
+{"case_id": "demo-1", "query": "Summarize the diligence thesis.", "expected_answer": "Placeholder golden answer for notebook alignment.", "generated_answer": "", "retrieved_doc_ids": [], "gold_relevant_doc_ids": [], "tool_trace": [], "deal_id": "demo-deal", "workspace_id": "demo-ws"}

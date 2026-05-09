@@ -1,0 +1,6 @@
+-- Optional Phase 6: enable Row Level Security when introducing multi-tenant demo users.
+-- Apply policies scoped to workspace_id / deal_id after auth is wired (Supabase JWT or API keys).
+--
+-- Example (do not run blindly — tailor to your auth model):
+-- ALTER TABLE chunks ENABLE ROW LEVEL SECURITY;
+-- CREATE POLICY chunks_workspace ON chunks FOR ALL USING (workspace_id = current_setting('app.workspace_id', true));
